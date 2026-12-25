@@ -1,0 +1,110 @@
+text,label
+"Your bank account is blocked. Share your OTP now",scam
+"You won a lottery of 5 lakh. Pay a fee to claim",scam
+"உங்கள் வங்கி கணக்கு முடக்கப்படும். உடனே ஓடிபி பகிரவும்",scam
+"Unga account block aagum, udane OTP sollunga",scam
+"Amma, I will reach home by 7",safe
+"Your OTP is 4821. Do not share it with anyone",safe
+"நாளை காலை 10 மணிக்கு வகுப்பு உள்ளது",safe
+"Naalaiku movie polama?",safe
+text,label
+"Your KYC has expired. Update it today at http://kyc-update.example",scam
+"Your electricity will be cut tonight. Call this number immediately",scam
+"Your SBI account is suspended. Verify your password now",scam
+"Congratulations! You won an iPhone. Pay Rs 99 delivery charge",scam
+"Work from home and earn 5000 daily. Join our Telegram group",scam
+"Your parcel is held by customs. Pay the fine to release it",scam
+"This is police. You are under digital arrest. Do not tell anyone",scam
+"Instant loan approved without documents. Install this app",scam
+"I sent money to you by mistake. Please send it back urgently",scam
+"Your SIM will be blocked in 2 hours. Share the code you received",scam
+"Invest 10000 and get 30000 in one week. Guaranteed",scam
+"Income tax refund pending. Click http://refund-claim.example",scam
+"Hi Mum, this is my new number. Send 8000 urgently",scam
+"Your reward points expire today. Enter card CVV to redeem",scam
+"Pay a registration fee to confirm your job offer",scam
+"Scan this QR code to receive your cashback",scam
+"Your courier contains illegal items. Transfer money to avoid a case",scam
+"உங்கள் KYC காலாவதியானது. உடனே இந்த லிங்கை கிளிக் செய்யவும்",scam
+"இன்று இரவு உங்கள் மின் இணைப்பு துண்டிக்கப்படும். உடனே அழைக்கவும்",scam
+"நீங்கள் 25 லட்சம் பரிசு வென்றுள்ளீர்கள். கட்டணம் செலுத்தவும்",scam
+"உங்கள் ஏடிஎம் கார்டு முடக்கப்பட்டது. பின் எண்ணை சொல்லுங்கள்",scam
+"வீட்டிலிருந்தே தினமும் 3000 சம்பாதிக்கலாம். முன்பணம் செலுத்துங்கள்",scam
+"காவல் துறையில் இருந்து பேசுகிறோம். உடனே பணம் அனுப்புங்கள்",scam
+"உங்களுக்கு கடன் அனுமதிக்கப்பட்டது. செயலியை பதிவிறக்கவும்",scam
+"அரசு உதவித்தொகை பெற உங்கள் ஓடிபி எண்ணை அனுப்பவும்",scam
+"உங்கள் பார்சல் சுங்கத்துறையில் உள்ளது. அபராதம் கட்டவும்",scam
+"பணத்தை இரட்டிப்பாக்க இன்றே முதலீடு செய்யுங்கள்",scam
+"உங்கள் வங்கி விவரங்களை உடனே புதுப்பிக்கவும்",scam
+"இலவச ரீசார்ஜ் பெற இந்த லிங்கை பத்து பேருக்கு பகிரவும்",scam
+"அம்மா, இது என் புது நம்பர். அவசரமாக பணம் அனுப்புங்க",scam
+"வேலை உறுதி. பதிவு கட்டணம் 1500 செலுத்தவும்",scam
+"உங்கள் சிம் கார்டு இன்று செயலிழக்கும். ஓடிபி சொல்லவும்",scam
+"குலுக்கலில் கார் வென்றுள்ளீர்கள். வரி பணம் அனுப்புங்கள்",scam
+"Unga KYC expire aayiduchu, indha link click pannunga",scam
+"Inniku night current cut aagum, udane indha number ku call pannunga",scam
+"Neenga lottery la 10 lakh jeyichirukeenga, fee kattunga",scam
+"Unga ATM card block aayiduchu, PIN number sollunga",scam
+"Veetla irundhe daily 2000 sambadhikalam, registration fee anupunga",scam
+"Naan police pesuren, case aagama irukka udane panam anupunga",scam
+"Loan ready ah iruku, indha app install pannunga",scam
+"Thappa unga account ku panam anupiten, thirumba anupunga",scam
+"Unga phone ku vandha OTP konjam sollunga sir",scam
+"Cashback venuma? Indha QR scan panni PIN podunga",scam
+"Amma idhu en pudhu number, urgent ah 5000 anupu",scam
+"Unga parcel la drugs iruku, udane money transfer pannunga",scam
+"Panam double aagum, innaike invest pannunga",scam
+"Free recharge venumna indha link ah share pannunga",scam
+"Job confirm, aana mudhala 2000 pay pannanum",scam
+"Unga bank account close aagum, details update pannunga",scam
+"Gift vandhiruku, delivery charge mattum kattunga",scam
+"Rs 500 debited from your account. If not you, call your bank",safe
+"Your OTP is 593201. Never share it with anyone",safe
+"Your parcel will be delivered today between 2 and 5 PM",safe
+"Salary of this month has been credited to your account",safe
+"Your electricity bill is generated. Due date is 10 January",safe
+"Bank staff will never ask for your PIN or password",safe
+"Your recharge of Rs 299 was successful",safe
+"Please visit the branch with your documents for KYC",safe
+"Meeting moved to 3 PM tomorrow",safe
+"Can you send me the project report tonight?",safe
+"Happy Christmas! Have a lovely day",safe
+"Your train ticket is confirmed. Coach S4 seat 22",safe
+"Doctor appointment is on Monday at 11 AM",safe
+"Please pay the college fees at the office counter",safe
+"I won the school quiz today!",safe
+"Police have closed the road for the festival procession",safe
+"Click the photo and send it to the family group",safe
+"உங்கள் கணக்கில் ரூ.1000 வரவு வைக்கப்பட்டது",safe
+"உங்கள் ஓடிபியை யாரிடமும் பகிர வேண்டாம்",safe
+"இன்று மாலை வீட்டுக்கு வாருங்கள்",safe
+"மின் கட்டணம் செலுத்த கடைசி நாள் ஜனவரி 10",safe
+"உங்கள் பார்சல் இன்று வழங்கப்படும்",safe
+"வங்கி நாளை விடுமுறை",safe
+"அம்மா, நான் பேருந்தில் ஏறிவிட்டேன்",safe
+"பள்ளி பரிசளிப்பு விழா வெள்ளிக்கிழமை நடைபெறும்",safe
+"காவல் நிலையம் அருகில் நான் காத்திருக்கிறேன்",safe
+"திட்ட அறிக்கையை நாளைக்குள் அனுப்பவும்",safe
+"மருத்துவரை திங்கட்கிழமை பார்க்க வேண்டும்",safe
+"இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள்",safe
+"ரீசார்ஜ் வெற்றிகரமாக முடிந்தது",safe
+"கடைக்கு போகும்போது பால் வாங்கி வா",safe
+"தேர்வு முடிவுகள் அடுத்த வாரம் வெளியாகும்",safe
+"உங்கள் கடவுச்சொல்லை வங்கி ஒருபோதும் கேட்காது",safe
+"Saayangalam veetuku vaanga",safe
+"Naan bus la iruken, 10 minutes la varuven",safe
+"Unga OTP yaarukum share pannadheenga",safe
+"Salary account la credit aayiduchu",safe
+"Current bill katta marandhudadha",safe
+"Parcel inniku delivery aagum",safe
+"Class eppo start aagum?",safe
+"Project report naalaiku anupunga",safe
+"Bank naalaiku leave",safe
+"Recharge panniten, check pannu",safe
+"Doctor kitta Monday polam",safe
+"Vaazhthukkal, neenga competition la jeyichinga",safe
+"College fees office counter la kattunga",safe
+"Saaptiya? Call pannu free ah irukum bodhu",safe
+"Kadaiku pona paal vaangitu vaa",safe
+"Police station pakkathula wait pandren",safe
+"Movie ticket book panniten",safe
